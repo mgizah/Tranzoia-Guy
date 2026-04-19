@@ -1,0 +1,15 @@
+.imag-bil {
+    width: 200px;
+    box-shadow: 14px 14px 10px rgba(0, 0, 0, 0.6);
+    border-radius: 9px;
+    
+    
+}
+.img-part {
+    display: grid;
+    grid-template-columns: 205px 1fr;
+
+ }
+ .div-pic {
+    padding-right: 20px;
+ }
